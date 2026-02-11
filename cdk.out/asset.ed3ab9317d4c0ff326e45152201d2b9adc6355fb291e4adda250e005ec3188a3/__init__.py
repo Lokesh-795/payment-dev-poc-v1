@@ -1,1 +1,0 @@
-"""Payment processing Lambda module."""

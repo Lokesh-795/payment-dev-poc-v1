@@ -1,1 +1,0 @@
-"""Payment ingestion Lambda module."""
